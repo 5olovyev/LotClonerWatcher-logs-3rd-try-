@@ -1,0 +1,36 @@
+{"ts": 1797155400.061, "event": "start", "lot_id": 36069331, "test_mode": false}
+{"ts": 1797155400.061, "event": "step", "name": "parse_offer_url", "state": "ok"}
+{"ts": 1797155400.061, "event": "step", "name": "build_plan", "state": "begin"}
+{"ts": 1797155400.333, "event": "page_parsed", "lang": "ru", "detected": "ru", "params_count": 9}
+{"ts": 1797155400.334, "event": "source", "source": "page", "note": "страница лота загружена (язык ru, параметров 9)"}
+{"ts": 1797155403.814, "event": "source", "source": "get_lot_fields", "note": "недоступен: LotParsingError (нормально для чужого лота)"}
+{"ts": 1797155408.087, "event": "seller_card", "seller_id": 858110, "found": true}
+{"ts": 1797155408.088, "event": "node", "node_id": 250, "via": "seller_card", "page_node": 250}
+{"ts": 1797155412.98, "event": "plan", "sub_name": "Аккаунты Rust", "node_id": 250, "currency": "₽", "source": "страница лота"}
+{"ts": 1797155418.054, "event": "form_parsed", "fields": ["csrf_token", "form_created_at", "offer_id", "node_id", "location", "deleted", "server_id", "fields[type]", "fields[summary][ru]", "fields[summary][en]", "fields[desc][ru]", "fields[desc][en]", "fields[payment_msg][ru]", "fields[payment_msg][en]", "fields[images]", "auto_delivery", "secrets", "price", "amount", "active"], "required": ["server_id", "fields[type]"], "fallback_from_orig": false, "info": [{"name": "server_id", "label": "Платформа", "kind": "select", "required": true, "options": 4, "default": ""}, {"name": "fields[type]", "label": "Тип предложения", "kind": "select", "required": true, "options": 3, "default": ""}, {"name": "fields[summary][ru]", "label": "Краткое описание", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "fields[summary][en]", "label": "Short description", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "fields[desc][ru]", "label": "Подробное описание", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "fields[desc][en]", "label": "Detailed description", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "fields[payment_msg][ru]", "label": "Сообщение покупателю после оплаты", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "fields[payment_msg][en]", "label": "Message to the buyer after payment", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "auto_delivery", "label": "Автоматическая выдача", "kind": "checkbox", "required": false, "options": 1, "default": ""}, {"name": "secrets", "label": "Товары", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "price", "label": "Цена за 1 шт.", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "amount", "label": "Наличие", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "active", "label": "Активное", "kind": "checkbox", "required": false, "options": 1, "default": "on"}]}
+{"ts": 1797155418.055, "event": "field_value", "name": "form_created_at", "value": "1797155417", "from": "form", "label": "", "shown": null, "reason": null}
+{"ts": 1797155418.055, "event": "field_value", "name": "deleted", "value": "", "from": "form", "label": "", "shown": null, "reason": null}
+{"ts": 1797155418.056, "event": "field_value", "name": "server_id", "value": "1223", "from": "option_match", "label": "Платформа", "shown": "PC", "reason": "ok"}
+{"ts": 1797155418.056, "event": "field_value", "name": "fields[type]", "value": "Продажа", "from": "option_match", "label": "Тип предложения", "shown": "Продажа", "reason": "ok"}
+{"ts": 1797155418.056, "event": "field_value", "name": "fields[payment_msg][ru]", "value": "", "from": "empty", "label": "Сообщение покупателю после оплаты", "shown": null, "reason": "no_param"}
+{"ts": 1797155418.057, "event": "field_value", "name": "fields[payment_msg][en]", "value": "", "from": "empty", "label": "Message to the buyer after payment", "shown": null, "reason": "no_param"}
+{"ts": 1797155418.057, "event": "field_value", "name": "fields[images]", "value": "", "from": "form", "label": "Картинки", "shown": null, "reason": null}
+{"ts": 1797155418.057, "event": "ru_fields", "title": "700-900 АФК ЧАСОВ RUST+ПЕРВАЯ ПОЧТА + ПОЛНЫЙ ДОСТУП + АВТОДОСТАВКА", "desc_len": 651}
+{"ts": 1797155422.898, "event": "page_parsed", "lang": "en", "detected": "ru", "params_count": 9}
+{"ts": 1797155422.899, "event": "en_translation_cache", "status": "miss"}
+{"ts": 1797155423.759, "event": "note", "text": "EN-название: машинный перевод"}
+{"ts": 1797155423.759, "event": "en_resolved", "what": "title", "src": "api", "dict_hits": 0}
+{"ts": 1797155423.759, "event": "en_translation_cache", "status": "miss"}
+{"ts": 1797155427.987, "event": "note", "text": "EN-описание: машинный перевод"}
+{"ts": 1797155427.988, "event": "en_resolved", "what": "desc", "src": "api", "dict_hits": 0}
+{"ts": 1797155427.989, "event": "price", "orig": 1220.600379, "new": 1525.75, "note": "+25%", "mode": "percent"}
+{"ts": 1797155427.989, "event": "secrets_count", "count": 20, "mask": "<hidden>"}
+{"ts": 1797155427.989, "event": "auto", "orig_auto": true, "mode": "follow", "auto": true, "amount": 20}
+{"ts": 1797155427.989, "event": "fields_summary", "total": 4, "filled": 2}
+{"ts": 1797155427.989, "event": "cat_empty_optional", "count": 2, "labels": ["Сообщение покупателю после оплаты", "Message to the buyer after payment"]}
+{"ts": 1797155428.598, "event": "duplicates", "checked": true, "my_lots": 15, "found": null}
+{"ts": 1797155428.598, "event": "step", "name": "make_lot_fields", "state": "begin"}
+{"ts": 1797155428.599, "event": "make_lot_fields", "result": "ok", "renew": "ok", "keys": ["active", "amount", "auto_delivery", "deleted", "fields[desc][en]", "fields[desc][ru]", "fields[images]", "fields[payment_msg][en]", "fields[payment_msg][ru]", "fields[summary][en]", "fields[summary][ru]", "fields[type]", "form_created_at", "node_id", "offer_id", "price", "server_id"]}
+{"ts": 1797155428.599, "event": "step", "name": "do_save", "state": "begin"}
+{"ts": 1797155436.496, "event": "save", "result": "ok", "new_lot_id": 85047070, "note": ""}
+{"ts": 1797155436.497, "event": "end", "outcome": "success", "reason": ""}
